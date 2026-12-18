@@ -36,7 +36,7 @@ class VariableSettings:
     max_length: int = 1000
     min_width: int = 500
     min_height: int = 150
-    extra_price: float = 25,482
+    extra_price: float = 25.482
 
 @dataclass
 class BaseSettings:
@@ -123,7 +123,7 @@ def _read_variables(cfg: RawConfigParser) -> VariableSettings:
         max_length=_get_int(cfg, s, "max_length", 1000),
         min_width=_get_int(cfg, s, "min_width", 500),
         min_height=_get_int(cfg, s, "min_height", 150),
-        extra_price=_get_float(cfg, s, "extra_price", 25,482),
+        extra_price=_get_float(cfg, s, "extra_price", 25.482),
     )
 
 def _read_base(cfg: RawConfigParser) -> BaseSettings:
